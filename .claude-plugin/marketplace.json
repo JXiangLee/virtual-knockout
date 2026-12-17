@@ -1,0 +1,14 @@
+{
+  "name": "virtual-knockout",
+  "description": "单细胞一键虚拟敲除（付费版，需授权码）",
+  "owner": {
+    "name": "JXiangLee"
+  },
+  "plugins": [
+    {
+      "name": "virtual-knockout",
+      "source": "./",
+      "description": "给出单细胞表达矩阵路径、靶基因和配色，用 scTenifoldKnk 做对照校准的虚拟敲除，输出下游基因、GO/KEGG 富集、可视化图和 PDF 报告"
+    }
+  ]
+}

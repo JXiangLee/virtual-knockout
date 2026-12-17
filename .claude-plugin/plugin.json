@@ -1,0 +1,17 @@
+{
+  "name": "virtual-knockout",
+  "version": "1.0.0",
+  "description": "单细胞一键虚拟敲除：scTenifoldKnk 2.0.0 加 100 个随机对照基因校准，输出下游基因表、GO/KEGG 富集、可视化图和 PDF 报告。需要授权码。Single-cell in silico gene knockout with control-calibrated scTenifoldKnk (license key required).",
+  "author": {
+    "name": "JXiangLee"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "bioinformatics",
+    "single-cell",
+    "scRNA-seq",
+    "virtual-knockout",
+    "scTenifoldKnk",
+    "生信"
+  ]
+}

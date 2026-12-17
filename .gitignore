@@ -1,0 +1,14 @@
+# 卖家私钥和签发记录绝不进仓库
+keys/
+*.pem
+*.pem.bak
+issued_licenses.csv
+license.key
+seller_tools*/
+dist/
+# 运行结果和系统文件
+VKO_*/
+.DS_Store
+._*
+.Rhistory
+.RData

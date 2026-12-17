@@ -1,0 +1,4 @@
+interface:
+  display_name: "单细胞一键虚拟敲除"
+  short_description: "给出表达矩阵路径、靶基因和配色，完成对照校准的虚拟敲除并出图"
+  default_prompt: "用 virtual-knockout，表达矩阵在 /path/to/data.rds，虚拟敲除 SNCA，配色用 npg"
